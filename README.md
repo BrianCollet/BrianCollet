@@ -8,7 +8,7 @@ I have 4+ years of experience designing, troubleshooting, and optimizing enterpr
 
 ## Certifications
 
-| Badge | Credential |
+|  | Credential |
 | :---: | --- |
 | <img src="assets/badges/az-305.svg" width="56" alt="Microsoft Certified Expert badge"> | [Microsoft Certified: Azure Solutions Architect Expert (AZ-305)](https://learn.microsoft.com/en-us/users/briancollet/credentials/c00c0b431045fd8d) |
 | <img src="assets/badges/az-104.png" width="56" alt="Azure Administrator Associate badge"> | [Microsoft Certified: Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/api/credentials/share/en-us/briancollet/24F5B2CE3C157937?sharingId=FF73113BC170D602) |
